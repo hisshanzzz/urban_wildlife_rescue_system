@@ -113,6 +113,10 @@ public class RescueTeam {
         this.status = status;
     }
 
+    public void setCurrentIncidents(int currentIncidents) {
+        this.currentIncidents = currentIncidents;
+    }
+
     public int getMaxIncidents() {
         return maxIncidents;
     }

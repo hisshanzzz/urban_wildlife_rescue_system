@@ -1,0 +1,5 @@
+teamId,maxIncidents,status,currentIncidents,members,animalTypes,skills,equipment
+T01,2,AVAILABLE,1,Nimal|Kasun,BIRD,first aid|climbing|trapped rescue,ladder|carrier|climbing equipment
+T02,3,AVAILABLE,0,Amali|Ruwan,REPTILE|MAMMAL,first aid|trapped rescue,hook|carrier|gloves
+T03,1,UNAVAILABLE,0,Sam|Dilini,BIRD|MAMMAL,climbing|first aid|trapped rescue,climbing equipment|carrier|ladder
+T04,2,AVAILABLE,0,Ishara|Tharindu|Nadeesha,BIRD|REPTILE|MAMMAL,first aid|trapped rescue,carrier|gloves|hook

@@ -100,6 +100,14 @@ public class RescueIncident {
         this.status = IncidentStatus.ASSIGNED;
     }
 
+    public void setAssignedTeamId(String teamId) {
+        if (teamId == null || teamId.trim().isEmpty()) {
+            this.assignedTeamId = null;
+        } else {
+            this.assignedTeamId = teamId.trim();
+        }
+    }
+
     public String describe() {
         return incidentId + " at " + location + " [" + status + "]";
     }

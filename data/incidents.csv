@@ -1,0 +1,6 @@
+incidentId,animalType,condition,count,location,immediateDanger,specialRequirement,reporterContact,environmentalRisk,status,priority,score,assignedTeamId
+INC-1001,BIRD,INJURED,1,Colombo,true,carrier,0771234567,2,PENDING_ASSIGNMENT,CRITICAL,75,
+INC-1002,REPTILE,TRAPPED,1,Kandy,true,hook,0712345678,3,PENDING_ASSIGNMENT,CRITICAL,72,
+INC-1003,MAMMAL,DISPLACED,2,Galle,false,,reporter@example.com,1,PENDING_ASSIGNMENT,MEDIUM,25,
+INC-1004,BIRD,ABANDONED,3,Colombo,false,carrier,0723456789,1,IN_PROGRESS,MEDIUM,28,T01
+INC-1005,MAMMAL,INJURED,1,Galle,false,,0734567890,1,COMPLETED,HIGH,41,T04
