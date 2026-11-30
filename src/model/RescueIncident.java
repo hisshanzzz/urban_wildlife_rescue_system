@@ -1,5 +1,6 @@
 package model;
 
+import exception.InvalidPriorityException;
 import exception.MissingLocationException;
 
 public class RescueIncident {
@@ -9,15 +10,21 @@ public class RescueIncident {
     private boolean immediateDanger;
     private String specialRequirement;
     private String reporterContact;
+    private int environmentalRisk;
+    private int score;
     private IncidentStatus status;
     private Priority priority;
     private String assignedTeamId;
 
     public RescueIncident(String incidentId, Animal animal, String location,
                           boolean immediateDanger, String specialRequirement,
-                          String reporterContact) throws MissingLocationException {
+                          String reporterContact, int environmentalRisk)
+            throws MissingLocationException, InvalidPriorityException {
         if (location == null || location.trim().isEmpty()) {
             throw new MissingLocationException("Location is missing");
+        }
+        if (environmentalRisk < 1 || environmentalRisk > 3) {
+            throw new InvalidPriorityException("Environmental risk must be from 1 to 3");
         }
         this.incidentId = incidentId;
         this.animal = animal;
@@ -25,6 +32,8 @@ public class RescueIncident {
         this.immediateDanger = immediateDanger;
         this.specialRequirement = specialRequirement;
         this.reporterContact = reporterContact;
+        this.environmentalRisk = environmentalRisk;
+        this.score = 0;
         this.status = IncidentStatus.REPORTED;
         this.priority = null;
         this.assignedTeamId = null;
@@ -52,6 +61,18 @@ public class RescueIncident {
 
     public String getReporterContact() {
         return reporterContact;
+    }
+
+    public int getEnvironmentalRisk() {
+        return environmentalRisk;
+    }
+
+    public int getScore() {
+        return score;
+    }
+
+    public void setScore(int score) {
+        this.score = score;
     }
 
     public IncidentStatus getStatus() {

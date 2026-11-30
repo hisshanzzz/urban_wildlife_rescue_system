@@ -23,6 +23,10 @@ public class Animal {
         return count;
     }
 
+    public int getRiskWeight() {
+        return 1;
+    }
+
     public String describe() {
         return type + ", " + condition + ", count " + count;
     }

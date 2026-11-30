@@ -6,6 +6,11 @@ public class Mammal extends Animal {
     }
 
     @Override
+    public int getRiskWeight() {
+        return 2;
+    }
+
+    @Override
     public String describe() {
         return "Mammal. " + super.describe();
     }
