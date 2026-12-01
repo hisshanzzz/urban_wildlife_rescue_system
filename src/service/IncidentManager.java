@@ -13,6 +13,7 @@ import exception.TeamUnavailableException;
 import io.FileManager;
 import model.Animal;
 import model.IncidentStatus;
+import model.Priority;
 import model.RescueIncident;
 import model.RescueTeam;
 
@@ -63,6 +64,10 @@ public class IncidentManager {
             incident.setStatus(IncidentStatus.PENDING_ASSIGNMENT);
         }
         return incident;
+    }
+
+    public Priority reassess(String incidentId) throws RescueException {
+        return calculator.assess(requireIncident(incidentId));
     }
 
     public List<RescueTeam> findTeams(String incidentId) throws RescueException {
